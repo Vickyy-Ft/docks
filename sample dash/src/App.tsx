@@ -12,7 +12,6 @@ import {
   Clock3,
   FileText,
   FolderCheck,
-  Layers3,
   LayoutDashboard,
   Link2,
   Menu,
@@ -211,11 +210,13 @@ export default function App() {
             e.preventDefault();
             navigate("Overview");
           }}
+          title="BidLens - AI-Powered Bid Compliance Platform"
         >
-          <span className="brand-icon">
-            <Layers3 size={22} />
-          </span>
-          bidlens<span className="brand-dot">.</span>
+          <img
+            src="/bidlens-logo-white.png"
+            alt="BidLens"
+            className="brand-logo-img"
+          />
         </a>
         <div className="workspace-label">PROCUREMENT INTELLIGENCE</div>
         <div className="workspace">
@@ -401,7 +402,7 @@ export default function App() {
                       <div
                         className="donut"
                         style={{
-                          background: `conic-gradient(#398275 0 ${coverage}%, #ecefe9 ${coverage}% 100%)`,
+                          background: `conic-gradient(#0A6BFF 0%, #1E40FF ${coverage}%, #E2E8F0 ${coverage}% 100%)`,
                         }}
                       >
                         <div>
@@ -414,12 +415,12 @@ export default function App() {
                       </div>
                       <div className="legend">
                         <Legend
-                          color="#398275"
+                          color="#0A6BFF"
                           title="Completed"
                           value={completed}
                         />
                         <Legend
-                          color="#e4a75a"
+                          color="#F59E0B"
                           title="Evidence gaps"
                           value={
                             bidders
@@ -428,12 +429,12 @@ export default function App() {
                           }
                         />
                         <Legend
-                          color="#9692b2"
+                          color="#3EA1FF"
                           title="Officer review"
                           value={6}
                         />
                         <Legend
-                          color="#cad2d0"
+                          color="#94A3B8"
                           title="Pending checks"
                           value={
                             bidders
